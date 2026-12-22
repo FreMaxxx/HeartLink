@@ -1,0 +1,17 @@
+name: HeartLink
+version: ${project.version}
+main: dev.heartlink.HeartLinkPlugin
+api-version: '1.21'
+description: Sends player hearts (health) to a HeartLink ESP8266 model via a relay server
+commands:
+  heartlink:
+    description: HeartLink
+    usage: /heartlink <link|unlink|status|reload>
+    permission: heartlink.use
+permissions:
+  heartlink.use:
+    description: Link your own HeartLink device
+    default: true
+  heartlink.admin:
+    description: Reload the plugin config
+    default: op
